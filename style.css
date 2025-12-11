@@ -1,0 +1,29 @@
+.hero{
+    width: 100%;
+    height: fit-content;
+    justify-items: center;
+}
+.photo{
+    width: 400px;
+    height: 450px;
+}
+.photo img{
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+} 
+.ikon{
+    font-size: 3.2rem;
+    transform: translateY(-50px);
+}
+.ikon i{
+    background: rgb(252, 185, 61);
+    border-radius: 50%;
+    width: 80px;
+    height: 85px;
+    justify-items: center;
+}
+button{
+    background: rgb(252, 185, 61);
+    border-radius: 20px;
+}
